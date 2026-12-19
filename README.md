@@ -359,6 +359,6 @@ I'm always interested in learning, building projects and connecting with great d
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071B1B,50:103B35,100:071B1B&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:102B50,100:071426&height=120&section=footer"/>
 
 </div>
