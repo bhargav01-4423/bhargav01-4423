@@ -250,7 +250,7 @@ I enjoy transforming ideas into functional applications through Java technologie
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+React;Building+Modern+Web+Applications;Backend+Development+%7C+REST+APIs;Learning+%7C+Building+%7C+Growing"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/bhargav01-4423">
 <img src="https://img.shields.io/badge/GITHUB-102B50?style=for-the-badge&logo=github&logoColor=60A5FA"/>
@@ -262,7 +262,7 @@ I enjoy transforming ideas into functional applications through Java technologie
 <img src="https://img.shields.io/badge/EMAIL-102B50?style=for-the-badge&logo=gmail&logoColor=60A5FA"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=3B82F6&height=2"/>
 
@@ -270,17 +270,22 @@ I enjoy transforming ideas into functional applications through Java technologie
 
 ## ABOUT ME
 
-Hello! I'm **Bhargava Adithya Jidugu**, an aspiring Java Full Stack Developer with a background in Computer Science and Engineering (Data Science).
+Hey! 👋 I'm **Bhargava Adithya Jidugu**, an aspiring Java Full Stack Developer.
 
-I enjoy developing modern web applications, building backend services and exploring technologies that solve real-world problems.
+I enjoy building web applications, learning new technologies, and solving coding problems (sometimes the bugs solve me first! 😄).
 
-My primary focus is **Java Backend Development with Spring Boot**, along with frontend technologies to build complete web applications.
+A little about me:
 
-- 🎓 B.Tech CSE – Data Science, St. Ann's College of Engineering and Technology (2022–2026).
-- 💻 Interested in Java Backend and Full Stack Development.
-- 🚀 Completed a Full Stack Development Internship at SmartBridge.
-- 🌱 Currently strengthening my knowledge of Microservices and backend architecture.
-- 🎯 Working towards becoming a professional Java Full Stack Developer.
+- 🎓 B.Tech in CSE – Data Science.
+- 💻 Interested in Backend and Full Stack Development.
+- ☕ Love working with Java and Spring Boot.
+- 🚀 Completed a Full Stack Development Internship at Infozit.
+- 🌱 Currently strengthening my skills and learning new thing .
+- 🔧 Enjoy building projects and turning ideas into reality.
+
+🎯 Aiming to become a skilled Java Full Stack Developer, build awesome projects, and finally write code that works on the first try! 😂
+
+**Code → Debug → Debug → Debug → Finally Learn → Repeat! 😄**
 
 <br/>
 
@@ -303,45 +308,6 @@ My primary focus is **Java Backend Development with Spring Boot**, along with fr
 ### DATABASE & DEVELOPER TOOLS
 
 <img src="https://skillicons.dev/icons?i=mysql,git,github,postman,vscode,eclipse&theme=dark"/>
-
-</div>
-
-<br/>
-
-## EXPERIENCE
-
-### Full Stack Development Intern
-
-**SmartBridge — APSCHE Collaboration**
-
-`May 2025 – July 2025` · Remote
-
-- Worked on a freelancing platform connecting clients and freelancers.
-- Contributed to project posting and project management features.
-- Worked on client and freelancer interfaces.
-- Explored collaboration features to improve the user experience.
-
-<br/>
-
-## PROJECTS
-
-### Responsive Restaurant Website
-
-A modern, responsive restaurant website designed to provide a clean and user-friendly browsing experience.
-
-**Focus:** Responsive UI · HTML · CSS
-
-<br/>
-
-## CURRENT LEARNING FOCUS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Java%20Backend-102B50?style=flat-square&logo=openjdk&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-102B50?style=flat-square&logo=springboot&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/Microservices-102B50?style=flat-square&logo=icloud&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/REST%20APIs-102B50?style=flat-square&logo=postman&logoColor=60A5FA"/>
-<img src="https://img.shields.io/badge/SQL-102B50?style=flat-square&logo=mysql&logoColor=60A5FA"/>
 
 </div>
 
@@ -383,10 +349,6 @@ I'm always interested in learning, building projects and connecting with great d
 <a href="mailto:bhargavadithya01@gmail.com">
 <img src="https://img.shields.io/badge/Email-102B50?style=for-the-badge&logo=gmail&logoColor=60A5FA"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=bhargav01-4423&style=flat-square&color=3B82F6&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
