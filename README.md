@@ -1,5 +1,22 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me aboutI am Bhargav, a Computer Science and Engineering graduate specializing in Data Science from St. Ann's College of Engineering and Technology (2022–2026). I am an aspiring Java Full Stack Developer with a strong interest in Java Backend Development and building scalable web applications.<br><br>My primary technical interests and skills include Java, Core Java, Spring Framework, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, SQL, MySQL, HTML, CSS, JavaScript and React. I am also familiar with Bootstrap, Tailwind CSS, Git, GitHub, Postman, Docker and Jenkins.<br><br>I completed a Full Stack Development Internship at infozit , where I worked on a E-commarce platform <br><br>I enjoy learning new technologies, solving programming problems and developing practical projects. I am currently focusing on strengthening my Java, Spring Boot, REST API and Microservices knowledge while improving my problem-solving and development skills.<br><br>My career goal is to become a skilled Java Full Stack Developer and contribute to real-world software projects.<br><br>**Please create a clean, modern and professional GitHub profile README with:**<br>- A welcoming introduction and About Me section.<br>- Technical skills organized into relevant categories.<br>- Programming languages, frameworks, databases and developer tools.<br>- Internship experience.<br>- Projects section.<br>- GitHub statistics and top languages.<br>- LinkedIn and email contact sections.<br>- A professional developer-themed design with tasteful badges and icons.<br><br>Keep the content suitable for a fresher developer. Do not claim advanced expertise, invent project links, or add inaccurate achievements or statistics. Make the profile visually appealing but not overcrowded.<br>⚡ Fun fact
+👨‍💻 About Me
+🎓 B.Tech in CSE - Data Science in 2026
+💻 Passionate about Full Stack Java Development
+🌱 Main focus on React.js and Spring Boot
+🚀 Built projects on Frontend and Backend responsive and api's handling
+💡 Love turning ideas into clean, responsive web experiences
+
+🛠️ Skills
+Frontend : HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap 5
+
+Backend : Core Java, Spring Boot, Hibernate, RESTful APIs
+
+Database : MySQL
+
+Tools : Git, GitHub, VS Code, Postman, Maven, MS Office, AI Prompting
+
+Core Concepts : OOPs, CRUD Operations, ORM, DOM Manipulation, LocalStorage
+
+Cloud : AWS(basic)
 
 
 ## 🌐 Socials:
