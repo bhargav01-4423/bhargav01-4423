@@ -115,7 +115,7 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
-<div align="center">
+<!-- <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061A20,50:0B302D,100:061A20&height=200&section=header&text=BHARGAVA%20ADITHYA&fontSize=46&fontColor=E8FFF8&fontAlignY=40&desc=FULL%20STACK%20JAVA%20DEVELOPER&descSize=16&descColor=00E5A8&descAlignY=62"/>
 
@@ -228,5 +228,175 @@ I enjoy transforming ideas into functional applications through Java technologie
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061A20,50:0B302D,100:061A20&height=110&section=footer"/>
 
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:102B50,100:071426&height=220&section=header&text=BHARGAVA%20ADITHYA&fontSize=48&fontColor=EAF2FF&fontAlignY=38&desc=ASPIRING%20JAVA%20FULL%20STACK%20DEVELOPER&descSize=15&descColor=60A5FA&descAlignY=60&animation=fadeIn"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+React;Building+Modern+Web+Applications;Backend+Development+%7C+REST+APIs;Learning+%7C+Building+%7C+Growing"/>
+
+<br/><br/>
+
+<a href="https://github.com/bhargav01-4423">
+<img src="https://img.shields.io/badge/GITHUB-102B50?style=for-the-badge&logo=github&logoColor=60A5FA"/>
+</a>
+<a href="https://linkedin.com/in/adithyaadithya4423">
+<img src="https://img.shields.io/badge/LINKEDIN-102B50?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
+</a>
+<a href="mailto:bhargavadithya01@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-102B50?style=for-the-badge&logo=gmail&logoColor=60A5FA"/>
+</a>
+
+<br/><br/>
+
+<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=3B82F6&height=2"/>
+
 </div>
 
+## ABOUT ME
+
+Hello! I'm **Bhargava Adithya Jidugu**, an aspiring Java Full Stack Developer with a background in Computer Science and Engineering (Data Science).
+
+I enjoy developing modern web applications, building backend services and exploring technologies that solve real-world problems.
+
+My primary focus is **Java Backend Development with Spring Boot**, along with frontend technologies to build complete web applications.
+
+- 🎓 B.Tech CSE – Data Science, St. Ann's College of Engineering and Technology (2022–2026).
+- 💻 Interested in Java Backend and Full Stack Development.
+- 🚀 Completed a Full Stack Development Internship at SmartBridge.
+- 🌱 Currently strengthening my knowledge of Microservices and backend architecture.
+- 🎯 Working towards becoming a professional Java Full Stack Developer.
+
+<br/>
+
+## TECHNICAL STACK
+
+<div align="center">
+
+### BACKEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark"/>
+
+<br/><br/>
+
+### FRONTEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark"/>
+
+<br/><br/>
+
+### DATABASE & DEVELOPER TOOLS
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,postman,vscode,eclipse&theme=dark"/>
+
+</div>
+
+<br/>
+
+## EXPERIENCE
+
+### Full Stack Development Intern
+
+**SmartBridge — APSCHE Collaboration**
+
+`May 2025 – July 2025` · Remote
+
+- Worked on a freelancing platform connecting clients and freelancers.
+- Contributed to project posting and project management features.
+- Worked on client and freelancer interfaces.
+- Explored collaboration features to improve the user experience.
+
+<br/>
+
+## PROJECTS
+
+### Responsive Restaurant Website
+
+A modern, responsive restaurant website designed to provide a clean and user-friendly browsing experience.
+
+**Focus:** Responsive UI · HTML · CSS
+
+<br/>
+
+## CURRENT LEARNING FOCUS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java%20Backend-102B50?style=flat-square&logo=openjdk&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-102B50?style=flat-square&logo=springboot&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/Microservices-102B50?style=flat-square&logo=icloud&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/REST%20APIs-102B50?style=flat-square&logo=postman&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/SQL-102B50?style=flat-square&logo=mysql&logoColor=60A5FA"/>
+
+</div>
+
+<br/>
+
+## GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhargav01-4423&show_icons=true&hide_border=true&bg_color=071426&title_color=60A5FA&icon_color=3B82F6&text_color=EAF2FF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargav01-4423&layout=compact&langs_count=6&hide_border=true&bg_color=071426&title_color=60A5FA&text_color=EAF2FF"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=bhargav01-4423&hide_border=true&background=071426&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=EAF2FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9BB4D0"/>
+
+</div>
+
+<br/>
+
+## CONNECT WITH ME
+
+<div align="center">
+
+I'm always interested in learning, building projects and connecting with great developers.
+
+<br/><br/>
+
+<a href="https://github.com/bhargav01-4423">
+<img src="https://img.shields.io/badge/GitHub-102B50?style=for-the-badge&logo=github&logoColor=60A5FA"/>
+</a>
+<a href="https://linkedin.com/in/adithyaadithya4423">
+<img src="https://img.shields.io/badge/LinkedIn-102B50?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
+</a>
+<a href="https://instagram.com/bhargava_adithya">
+<img src="https://img.shields.io/badge/Instagram-102B50?style=for-the-badge&logo=instagram&logoColor=60A5FA"/>
+</a>
+<a href="mailto:bhargavadithya01@gmail.com">
+<img src="https://img.shields.io/badge/Email-102B50?style=for-the-badge&logo=gmail&logoColor=60A5FA"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=bhargav01-4423&style=flat-square&color=3B82F6&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+
+### BUILD WITH PURPOSE. LEARN EVERY DAY. GROW ALWAYS.
+
+<sub>Thanks for visiting my profile. Have a great day!</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071B1B,50:103B35,100:071B1B&height=120&section=footer"/>
+
+</div>
