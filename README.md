@@ -313,7 +313,7 @@ A little about me:
 
 <br/>
 
-## GITHUB ANALYTICS
+<!-- ## GITHUB ANALYTICS
 
 <div align="center">
 
@@ -327,7 +327,7 @@ A little about me:
 
 </div>
 
-<br/>
+<br/> -->
 
 ## CONNECT WITH ME
 
